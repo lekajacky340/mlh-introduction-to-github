@@ -14,3 +14,10 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+
+
+## My first commit
+
+Hello from lekajacky340 — I completed the Introduction to GitHub exercise for MLH Global Hack Week: Open Source Week.
+
+![Octocat](https://octodex.github.com/images/Professortocat_v2.png)
